@@ -18,9 +18,6 @@ app.add_middleware(
 )
 
 app.include_router(auth_router)
-@app.get("/")
-async def root():
-    return {"message": "Welcome to AdmitFlow Auth API"}
 
 def get_current_user(request:Request):
     user = request.session.get("user")
